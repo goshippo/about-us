@@ -4,11 +4,11 @@ At Shippo we look at 3 dimensions for a software engineering candidate
 
 * __Core values and [behaviors](README.md) fit__ - do you approach software engineering with the same mindset as we do, do you share similar values about customers and work?
 * __Technical Ability__ - can you problem solve and build code that would work in production
-* __Diversity of Thought__ - how do you approach problems, how has your past experiences shaped your thinking
+* __Diversity of Thought__ - how do you approach problems, how have your past experiences shaped your thinking
 
 ### General Flow
 
-We have a pretty straight forward process.  We aim to make it speedy, painless (as possible) while still making sure you and Shippo vet each other appropriately.  We will also adapt the process based on your skills, so we will try to tailor some questions more towards your skillset.
+We have a pretty straightforward process.  We aim to make it speedy, painless (as possible) while still making sure you and Shippo vet each other appropriately.  We will also adapt the process based on your skills, so we will try to tailor some questions more towards your skillset.
 
 Here's a general outline of the process:
 
@@ -38,13 +38,13 @@ For Shippos, here is our detailed internal [Wiki](https://shippo.atlassian.net/w
 
 We understand that on-site technical interviews can be stressful.  Here are some of our principles that might alleviate the stress:
 
-* The problems that we ask are real life problems that we have solved in the past.  We made simpler versions of them to fit within the alloted time. The idea is to give you a sense of what day-to-day work is like at Shippo.
+* The problems that we ask are real life problems that we have solved in the past.  We made simpler versions of them to fit within the allotted time. The idea is to give you a sense of what day-to-day work is like at Shippo.
 * We are not looking to evaluate your answer against a gold standard. Instead, we are looking to get to know you, e.g. how you approach problems, and how you communicate solutions.
 * Be yourself! We are trying to get to know you, and we want you to get to know us. The more natural you are, the more we can gauge whether you'll love working at Shippo.
 
 Also, take a breath and relax, we're not trying to trick you or give you ridiculous puzzle or math problems :).
 
-Here's a full [flow](rsrcs/hiring_tree.png) diagram in case you're curious, and is not completely accurate as we do adjust based on the your skills.
+Here's a full [flow](rsrcs/hiring_tree.png) diagram in case you're curious, and is not completely accurate as we do adjust based on your skills.
 
 ## Join us!
 

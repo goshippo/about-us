@@ -51,9 +51,9 @@ Adopting core behaviors and measuring what matters helps us reach the "learning 
 
 These individual behaviors will make our team stronger :muscle:
 
-Behavior | Re-enforces Core Value
+Behavior | Reinforces Core Value
 --------- | ------------
-Code it like you're going maintain it forever | Customers For The Win
+Code it like you're going to maintain it forever | Customers For The Win
 Dare greatly | We Are Passionate About Hard Challenges
 Be kind to yourself | We Are High In Conscientiousness
 Ask Why? | Customers For The Win, We Are Optimists
@@ -67,13 +67,13 @@ We establish company wide OKRs and then spend each quarter working on building a
 1. All new e-commerce businesses choose Shippo
 2. Expand product value upmarket to larger ecommerce merchants
 
-The second part is having CFRs (continuous, feedback, recognition), which is using [1x1s](1x1.md), our OKRs software and giving each other meaniful and timely [feedback](feedback.md) to help reach our goals.  When key results don't make sense anymore, we adjust them, and we're always looking to improve them.
+The second part is having CFRs (continuous, feedback, recognition), which is using [1x1s](1x1.md), our OKRs software and giving each other meaningful and timely [feedback](feedback.md) to help reach our goals.  When key results don't make sense anymore, we adjust them, and we're always looking to improve them.
 
 ## Putting it in practice
 
 <img src=rsrcs/keep_calm.jpeg><br/>
 
-Phew, thats a lot to take in.  So how do we take all these concepts and put it in practice at Shippo?  By making it part of our day to day activities like these:
+Phew, that's a lot to take in.  So how do we take all these concepts and put it in practice at Shippo?  By making it part of our day to day activities like these:
 
 ### Support doing things well
 
@@ -82,7 +82,7 @@ Phew, thats a lot to take in.  So how do we take all these concepts and put it i
 - [Hackathons](hackathon.md) to try new things and have fun doing it
 - We expect work/life balance.  You should have your weekends and vacation to recharge.  When we have company holidays, we take them off.
 - On-call that's reasonable; we have a formal rotation, and do deploys during work hours and even if you're on-call, you are rarely paged off hours.
-- Tech debt is paid at constant intervals and all projects accounts for this time.
+- Tech debt is paid at constant intervals and all projects account for this time.
 
 ### We really care about making Shippo a great place to work
 
