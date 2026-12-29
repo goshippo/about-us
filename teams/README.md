@@ -11,7 +11,7 @@ Viserion | Merchant Experience | Focused on retention and customer experience fo
 Hydra | Core | Focused on high performance, high scale core services such as rating engine, data pipeline, tracking services | `We build foundational systems that power Shippo`
 C-ops | Carrier Ops | Focused on integrations with our carrier partners such as USPS, Fedex, UPS, DHL and others | `We power simple, reliable and secure access to the carrier network for everyone who wants to ship`
 
-For more information, here are detailed team [responsibilites](https://shippo.atlassian.net/wiki/spaces/ENGG/pages/929234978/Team+Responsibilities)
+For more information, here are detailed team [responsibilities](https://shippo.atlassian.net/wiki/spaces/ENGG/pages/929234978/Team+Responsibilities)
 
 _Note, links are internal_
 

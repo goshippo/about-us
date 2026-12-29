@@ -11,7 +11,7 @@ It is a tool for `change management` not an actual software development methodol
 - Deliver Often
 - Balance Demand against Throughput
 - Prioritize
-- Attack Sources of Varriability to Improve Predictability
+- Attack Sources of Variability to Improve Predictability
 
 
 From David Anderson's [book](https://www.amazon.com/Kanban-David-J-Anderson-ebook/dp/B0057H2M70/ref=sr_1_3?keywords=kanban&qid=1550984678&s=books&sr=1-3)

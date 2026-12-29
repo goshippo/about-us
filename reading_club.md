@@ -9,7 +9,7 @@ What: Discussions in this [slack channel](https://shippo.slack.com/messages/CJC6
 ### Recent Book Club Selections
 
 - [Ruined by Design](https://www.goodreads.com/book/show/44432844-ruined-by-design) by Mike Monteiro - how designers destroyed the world
-- [Quiet](https://www.goodreads.com/book/show/8520610-quiet) by Susain Cain - power of introverts
+- [Quiet](https://www.goodreads.com/book/show/8520610-quiet) by Susan Cain - power of introverts
 - [Radical Candor](https://www.goodreads.com/book/show/29939161-radical-candor) by Kim Scott - care deeply, challenge directly
 
 ### Recent Video Selections
@@ -20,7 +20,7 @@ What: Discussions in this [slack channel](https://shippo.slack.com/messages/CJC6
 
 ### Generally Interesting Material
 
-There are a lot of books, blogs, articles we read but some really stick out and speak to us.  Here are some that's made a difference
+There are a lot of books, blogs, articles we read but some really stick out and speak to us.  Here are some that have made a difference
 
 Books:
 - [Drive by Daniel Pink](https://www.amazon.com/Drive-Surprising-Truth-About-Motivates/dp/1594484805/ref=sr_1_1?hvadid=177133589948&hvdev=c&hvlocphy=9031939&hvnetw=g&hvpos=1t1&hvqmt=e&hvrand=5940949412523741366&hvtargid=aud-647006051489%3Akwd-15696442862&keywords=drive+by+daniel+pink&qid=1554835746&s=gateway&sr=8-1) - Unlocking Intrinsic Motivations through Autonomy, Mastery, Purpose
@@ -28,7 +28,7 @@ Books:
 - [Kanban](https://www.amazon.com/Kanban-Successful-Evolutionary-Technology-Business/dp/0984521402/ref=asc_df_0984521402/?tag=hyprod-20&linkCode=df0&hvadid=312118059795&hvpos=1o1&hvnetw=g&hvrand=2482511824469191831&hvpone=&hvptwo=&hvqmt=&hvdev=c&hvdvcmdl=&hvlocint=&hvlocphy=9061260&hvtargid=pla-457783630739&psc=1) by David Anderson - Focus on Quality, Limit work in progress, focus on shipping to production
 - [Measure What Matters](https://www.amazon.com/Measure-What-Matters-Google-Foundation-ebook/dp/B078FZ9SYB/ref=sr_1_2?keywords=measure+what+matters&qid=1550941113&s=books&sr=1-2) by John Doerr - OKRs and CFRs
 - [Originals](https://www.amazon.com/Originals-How-Non-Conformists-Move-World/dp/014312885X/ref=sr_1_2?keywords=originals&qid=1554835772&s=gateway&sr=8-2)
-- [The Undoing Project](https://www.amazon.com/Undoing-Project-Friendship-Changed-Minds/dp/0393354776/ref=sr_1_1?keywords=the+undoing+project&qid=1554835816&s=gateway&sr=8-1) - pscyhology on how people behave
+- [The Undoing Project](https://www.amazon.com/Undoing-Project-Friendship-Changed-Minds/dp/0393354776/ref=sr_1_1?keywords=the+undoing+project&qid=1554835816&s=gateway&sr=8-1) - psychology on how people behave
 
 Articles:
 - [Google's Quest to build the perfect team](https://www.nytimes.com/2016/02/28/magazine/what-google-learned-from-its-quest-to-build-the-perfect-team.html)

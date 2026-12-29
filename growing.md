@@ -1,6 +1,6 @@
 ## Growing at Shippo (WIP)
 
-This doc describes how we grow in responsibilities at Shippo.  Its really a guideline of how you'd advance your skills.  This is also tied to advancement at Shippo and growing your role.  While titles somewhat matter, its really your desires, skills and responsibilities that determine your place at the company.
+This doc describes how we grow in responsibilities at Shippo.  It's really a guideline of how you'd advance your skills.  This is also tied to advancement at Shippo and growing your role.  While titles somewhat matter, it's really your desires, skills and responsibilities that determine your place at the company.
 
 ### How we evaluate performance
 
@@ -15,15 +15,15 @@ We do formal evaluations every quarter, with alternating topics of performance e
 
 ### Levels
 
-In the end, we still need tiers to be fair, so here's rough sketch of our levels
+In the end, we still need tiers to be fair, so here's a rough sketch of our levels
 
 ![Eng Levels](rsrcs/eng_levels.png)
 
-Detailed descriptions are forth coming.
+Detailed descriptions are forthcoming.
 
 ### Compensation
 
-The question might come up to "well how does this translate to salaries and raises"?  While its related, its not directly tied, here's how we calculate it is based on these 4 things
+The question might come up to "well how does this translate to salaries and raises"?  While it's related, it's not directly tied, here's how we calculate it is based on these 4 things
 
 * Employee performance
 * Business impact

@@ -1,6 +1,6 @@
 ## Giving and receiving feedback
 
-First, a good exercise about "[finding your ideal boss](https://medium.com/s/story/how-to-identify-your-ideal-boss-fd6bf03ead5f)" to write an article about yourself that describes your ideals and quriks.  Here's an example of [one](https://docs.google.com/document/d/1ScegJ05KSpKpF66TAmK-ir8-zHdrD2MbFJaMGf0CGfI/edit).
+First, a good exercise about "[finding your ideal boss](https://medium.com/s/story/how-to-identify-your-ideal-boss-fd6bf03ead5f)" to write an article about yourself that describes your ideals and quirks.  Here's an example of [one](https://docs.google.com/document/d/1ScegJ05KSpKpF66TAmK-ir8-zHdrD2MbFJaMGf0CGfI/edit).
 
 This will create a level playing field and give a good idea of who you are as a person, and then build out the ability to give and receive feedback based on some details about oneself.
 

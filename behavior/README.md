@@ -3,7 +3,7 @@
 [_The best teams focus on fundamental skills_](https://medium.com/swlh/leaders-be-the-dumbest-in-the-room-777060a38d86)    
 [In this world, HOW we do anything means everything.](https://www.howistheanswer.com/how/)
 
-### Code it like you're going maintain it forever
+### Code it like you're going to maintain it forever
 
 At Shippo, Engineering is not just a series of tasks to complete: it is building a quality system that serves the company’s goals today and into the future.  When we build, we build as if we will maintain it forever, favoring things like readability, testability and quality over fast-hack solutions.  
 
@@ -27,6 +27,6 @@ This implies that you will take your time to gather all the context you need and
 
 ### Background
 
-We held 4 engineering wide meetings, each with a specific topic and That's where we came up with the above core behaviors.  We went around the room and asked each engineer to come up with things that mattered to them and best embodied Shippo or what we strived to be.  
+We held 4 engineering wide meetings, each with a specific topic and that's where we came up with the above core behaviors.  We went around the room and asked each engineer to come up with things that mattered to them and best embodied Shippo or what we strived to be.  
 
 There was also a 5th one that needs some more thoughts, but it was `win as a team` but needs a little work.
